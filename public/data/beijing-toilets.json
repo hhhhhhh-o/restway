@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-22T09:53:19.131Z",
+  "updatedAt": "2026-12-06T10:31:18.649Z",
   "elements": [
     {
       "type": "node",
@@ -13932,6 +13932,79 @@
       }
     },
     {
+      "type": "node",
+      "id": 14425916701,
+      "lat": 39.6235743,
+      "lon": 116.8192703,
+      "tags": {
+        "amenity": "toilets",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14428630801,
+      "lat": 39.93526,
+      "lon": 116.3808314,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14428630901,
+      "lat": 39.9352318,
+      "lon": 116.3794228,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14428631001,
+      "lat": 39.9360605,
+      "lon": 116.378986,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14432353180,
+      "lat": 39.944555,
+      "lon": 115.61264,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14432353181,
+      "lat": 39.9429792,
+      "lon": 115.6149523,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14433783748,
+      "lat": 39.8234738,
+      "lon": 115.9515526,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14442147144,
+      "lat": 40.479284,
+      "lon": 116.3720262,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
       "type": "way",
       "id": 40632240,
       "center": {
@@ -21333,6 +21406,7 @@
       ],
       "tags": {
         "access": "private",
+        "addr:place": "北京市第十一中学西校区",
         "amenity": "toilets",
         "building": "school",
         "building:levels": "3"
@@ -21355,6 +21429,7 @@
       ],
       "tags": {
         "access": "private",
+        "addr:place": "北京市第十一中学西校区",
         "amenity": "toilets",
         "building": "yes",
         "building:levels": "3"
@@ -22722,6 +22797,68 @@
       "tags": {
         "amenity": "toilets",
         "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1583586877,
+      "center": {
+        "lat": 39.877944,
+        "lon": 116.2907436
+      },
+      "nodes": [
+        14408554140,
+        14408554141,
+        14408554142,
+        14408554143,
+        14408554140
+      ],
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "building": "yes",
+        "changing_table": "no",
+        "toilets:disposal": "flush"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1587948366,
+      "center": {
+        "lat": 40.1468845,
+        "lon": 116.28435
+      },
+      "nodes": [
+        14441420987,
+        14441420988,
+        14441420989,
+        14441420990,
+        14441420987
+      ],
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "building": "yes",
+        "unisex": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1589043559,
+      "center": {
+        "lat": 39.9095292,
+        "lon": 116.1512202
+      },
+      "nodes": [
+        14448132959,
+        14448132958,
+        14448132957,
+        14448132956,
+        14448132959
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "name": "公共卫生间"
       }
     },
     {
