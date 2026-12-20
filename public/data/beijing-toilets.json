@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:31:18.649Z",
+  "updatedAt": "2026-12-20T08:19:37.649Z",
   "elements": [
     {
       "type": "node",
@@ -13734,15 +13734,6 @@
     },
     {
       "type": "node",
-      "id": 14272297031,
-      "lat": 39.8943654,
-      "lon": 116.3964555,
-      "tags": {
-        "amenity": "toilets"
-      }
-    },
-    {
-      "type": "node",
       "id": 14272312100,
       "lat": 39.8940318,
       "lon": 116.4001249,
@@ -14002,6 +13993,32 @@
       "lon": 116.3720262,
       "tags": {
         "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14483099962,
+      "lat": 40.1449868,
+      "lon": 116.2755418,
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "female": "yes",
+        "male": "yes",
+        "toilets:disposal": "flush"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14483099965,
+      "lat": 40.1465477,
+      "lon": 116.2809877,
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "female": "yes",
+        "male": "yes",
+        "toilets:disposal": "flush"
       }
     },
     {
@@ -22838,8 +22855,10 @@
       "tags": {
         "access": "yes",
         "amenity": "toilets",
-        "building": "yes",
-        "unisex": "yes"
+        "building": "toilets",
+        "fee": "no",
+        "unisex": "yes",
+        "wheelchair": "yes"
       }
     },
     {
@@ -22859,6 +22878,121 @@
       "tags": {
         "amenity": "toilets",
         "name": "公共卫生间"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1592934907,
+      "center": {
+        "lat": 39.8892543,
+        "lon": 116.4104168
+      },
+      "nodes": [
+        14476319073,
+        14476319074,
+        14476319075,
+        14476319076,
+        14476319073
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1594771249,
+      "center": {
+        "lat": 39.9458399,
+        "lon": 116.2762327
+      },
+      "nodes": [
+        14493964305,
+        14493964306,
+        14493964307,
+        14493964308,
+        14493964309,
+        14493964305
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1594771463,
+      "center": {
+        "lat": 39.9481545,
+        "lon": 116.2705894
+      },
+      "nodes": [
+        14493961038,
+        14493961039,
+        14493961040,
+        14493961041,
+        14493961038
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1595410809,
+      "center": {
+        "lat": 39.9533096,
+        "lon": 116.288432
+      },
+      "nodes": [
+        14500480811,
+        14500480812,
+        14500480813,
+        14500480814,
+        14500480811
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1595755953,
+      "center": {
+        "lat": 39.933863,
+        "lon": 116.2466082
+      },
+      "nodes": [
+        14503861477,
+        14503841454,
+        14503861350,
+        14503841436,
+        14503861477
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1595755963,
+      "center": {
+        "lat": 39.9349218,
+        "lon": 116.2475464
+      },
+      "nodes": [
+        14503861471,
+        14503841438,
+        14503841492,
+        14503841424,
+        14503861471
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "yes"
       }
     },
     {
