@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:19:37.649Z",
+  "updatedAt": "2026-12-27T08:57:36.525Z",
   "elements": [
     {
       "type": "node",
@@ -3238,7 +3238,8 @@
       "lat": 39.8945585,
       "lon": 116.3872325,
       "tags": {
-        "amenity": "toilets"
+        "amenity": "toilets",
+        "wheelchair": "limited"
       }
     },
     {
@@ -10834,8 +10835,8 @@
     {
       "type": "node",
       "id": 11659683133,
-      "lat": 40.0125097,
-      "lon": 116.3054265,
+      "lat": 40.0125064,
+      "lon": 116.3054437,
       "tags": {
         "amenity": "toilets"
       }
@@ -14022,6 +14023,44 @@
       }
     },
     {
+      "type": "node",
+      "id": 14505720207,
+      "lat": 39.5634855,
+      "lon": 116.0758944,
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "toilets:disposal": "pitlatrine"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14511910001,
+      "lat": 39.9458326,
+      "lon": 116.276299,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14511910002,
+      "lat": 39.9483513,
+      "lon": 116.270735,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14511910101,
+      "lat": 39.9422893,
+      "lon": 116.2888554,
+      "tags": {
+        "amenity": "toilets"
+      }
+    },
+    {
       "type": "way",
       "id": 40632240,
       "center": {
@@ -14388,7 +14427,7 @@
         "amenity": "toilets",
         "building": "yes",
         "fee": "no",
-        "name": "人大西侧路",
+        "name": "公共厕所(人大西侧路)",
         "opening_hours": "Mo-Su 05:00-23:00; Apr-Oct Mo-Su 05:00-24:00",
         "operator": "北京市西城区环境卫生服务中心",
         "ref": "102-01-7-A-022"
@@ -22989,6 +23028,65 @@
         14503841492,
         14503841424,
         14503861471
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1595917082,
+      "center": {
+        "lat": 39.5775448,
+        "lon": 116.0767798
+      },
+      "nodes": [
+        14505700667,
+        14505700668,
+        14505700669,
+        14505700670,
+        14505700667
+      ],
+      "tags": {
+        "access": "yes",
+        "amenity": "toilets",
+        "building": "yes",
+        "toilets:disposal": "flush"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1596098847,
+      "center": {
+        "lat": 39.8789744,
+        "lon": 116.3638209
+      },
+      "nodes": [
+        14507772396,
+        14507772397,
+        14507772398,
+        14507772399,
+        14507772396
+      ],
+      "tags": {
+        "amenity": "toilets",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1597384544,
+      "center": {
+        "lat": 39.9460073,
+        "lon": 116.2792762
+      },
+      "nodes": [
+        14519822017,
+        14519822018,
+        14519822019,
+        14519822020,
+        14519822017
       ],
       "tags": {
         "amenity": "toilets",
